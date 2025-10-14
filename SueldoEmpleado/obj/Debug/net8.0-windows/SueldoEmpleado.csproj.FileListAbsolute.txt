@@ -1,0 +1,16 @@
+C:\Users\SLAYER\source\repos\SueldoEmpleado\SueldoEmpleado\bin\Debug\net8.0-windows\SueldoEmpleado.exe
+C:\Users\SLAYER\source\repos\SueldoEmpleado\SueldoEmpleado\bin\Debug\net8.0-windows\SueldoEmpleado.deps.json
+C:\Users\SLAYER\source\repos\SueldoEmpleado\SueldoEmpleado\bin\Debug\net8.0-windows\SueldoEmpleado.runtimeconfig.json
+C:\Users\SLAYER\source\repos\SueldoEmpleado\SueldoEmpleado\bin\Debug\net8.0-windows\SueldoEmpleado.dll
+C:\Users\SLAYER\source\repos\SueldoEmpleado\SueldoEmpleado\bin\Debug\net8.0-windows\SueldoEmpleado.pdb
+C:\Users\SLAYER\source\repos\SueldoEmpleado\SueldoEmpleado\obj\Debug\net8.0-windows\SueldoEmpleado.Form1.resources
+C:\Users\SLAYER\source\repos\SueldoEmpleado\SueldoEmpleado\obj\Debug\net8.0-windows\SueldoEmpleado.csproj.GenerateResource.cache
+C:\Users\SLAYER\source\repos\SueldoEmpleado\SueldoEmpleado\obj\Debug\net8.0-windows\SueldoEmpleado.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SLAYER\source\repos\SueldoEmpleado\SueldoEmpleado\obj\Debug\net8.0-windows\SueldoEmpleado.AssemblyInfoInputs.cache
+C:\Users\SLAYER\source\repos\SueldoEmpleado\SueldoEmpleado\obj\Debug\net8.0-windows\SueldoEmpleado.AssemblyInfo.cs
+C:\Users\SLAYER\source\repos\SueldoEmpleado\SueldoEmpleado\obj\Debug\net8.0-windows\SueldoEmpleado.csproj.CoreCompileInputs.cache
+C:\Users\SLAYER\source\repos\SueldoEmpleado\SueldoEmpleado\obj\Debug\net8.0-windows\SueldoEmpleado.dll
+C:\Users\SLAYER\source\repos\SueldoEmpleado\SueldoEmpleado\obj\Debug\net8.0-windows\refint\SueldoEmpleado.dll
+C:\Users\SLAYER\source\repos\SueldoEmpleado\SueldoEmpleado\obj\Debug\net8.0-windows\SueldoEmpleado.pdb
+C:\Users\SLAYER\source\repos\SueldoEmpleado\SueldoEmpleado\obj\Debug\net8.0-windows\SueldoEmpleado.genruntimeconfig.cache
+C:\Users\SLAYER\source\repos\SueldoEmpleado\SueldoEmpleado\obj\Debug\net8.0-windows\ref\SueldoEmpleado.dll
